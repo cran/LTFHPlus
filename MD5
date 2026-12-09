@@ -1,6 +1,6 @@
-5ae66569f3ad8a2e8567d3e656f68ef1 *DESCRIPTION
-cf87d3ee2a9b3b2f687fbfd31218a6f9 *NAMESPACE
-6897e664bb7105b6c9e9e4cabdf3b18e *NEWS.md
+89c899c43f343b9da453c3462f97f4ac *DESCRIPTION
+cd64fb26df80dc402a0d920415b3dbac *NAMESPACE
+8070e80c04801dee92021330efc15691 *NEWS.md
 de46d5081da66755da4dba9b1f9e47f7 *R/Covariance_matrix_functions.R
 3c72990ab91045d628d930094579c204 *R/Estimate_liabilities.R
 27deb48fe4c6660cbfba85b86f4146c7 *R/Helper_functions.R
@@ -11,14 +11,14 @@ e7d5aa3c99e9a8452c67c08910271151 *R/Labelling_and_plotting_functions.R
 bc9e382d9519da6a2a5b322cc96e0414 *R/Outdated_covariance_matrix_functions.R
 1192839c00a55ad51e8a79bf512bfa4c *R/Outdated_estimate_liabilitites.R
 c59ecab64f669b548cba6775debf5047 *R/RcppExports.R
-b11d124ead5fdd7f18c6ba6279f72d70 *R/Simulate_under_LTM.R
+803294b6911d447ebb9b3633135bc9fd *R/Simulate_under_LTM.R
 d6c26acf090cc77805cea61b710ce2db *R/The_Gibbs_Sampler.R
 799bc9620e18d30fe66a7e2639803127 *R/est_gen_liab_noFH_corr_trait.R
 853141a5de56552ca6754267e9335ad5 *R/graph_to_trio.R
 37a0784b4ddebf058922020cde8dd91a *R/prepare_LTFHPlus_input.R
 407691261b8ccbf48f8b54bd874534c4 *README.md
-d54042561b90aafd8a9a202ea63e1e4b *build/partial.rdb
-80b76ec2cc665db5f1df837e8c24c908 *man/LTFHPlus-package.Rd
+14d179053a0c6b1b9097c5644394d35c *build/partial.rdb
+5b1d008c9e2ef39179a6a6aa4cc22731 *man/LTFHPlus-package.Rd
 f84d2167401a3798a871247e4cb99ca0 *man/Relation_per_proband_plot.Rd
 d770d15eebbca3c7451ecffecf91eb70 *man/attach_attributes.Rd
 01d841167485ad8f14bfc11b8449dd2f *man/construct_covmat.Rd
